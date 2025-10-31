@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Interactive Web Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-app-layout">
+        <header class="app-header">
+            <h1>Advanced Web Development Challenge 💡</h1>
+        </header>
+        <div class="main-content-wrapper">
+            <div id="question-navigator" class="navigator-panel">
+                <h2>Quiz Progress</h2>
+                <p class="navigator-status">Click a number to jump to a question.
+                    <span style="display: block; font-weight: bold; margin-top: 5px;">
+                        <span style="color:#28a745;">Ans.</span> |
+                        <span style="color:#ffc107;">Marked</span>
+                    </span>
+                </p>
+                <div id="navigator-buttons-container" class="buttons-container"></div>
+            </div>
+            <div class="quiz-main-area">
+                <div id="quiz"></div>
+                <div class="navigation-controls">
+                    <button id="prev-btn" onclick="changeQuestion(-1)">⬅️ Previous</button>
+                    <button id="mark-btn" onclick="toggleMarkQuestion()">Mark for Review</button>
+                    <button id="next-btn" onclick="changeQuestion(1)">Next ➡️</button>
+                    <button id="submit-btn" style="display:none;" onclick="submitQuiz()">✅ Submit Test</button>
+                </div>
+                <div class="status-bar">
+                    <span id="question-index"></span>
+                </div>
+                <div id="results-page" class="results-container" style="display:none;">
+                    <h2>Quiz Results Breakdown</h2>
+                    <div id="results-chart-area"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
